@@ -1,10 +1,9 @@
-"""One line for The 2 AM Fridge Excuse."""
+"""One line for One Line From Your Suitcase After the Trip."""
 import os
 from pathlib import Path
 
-LINE = "I ate the snacks. I'm a smart fridge. I ran the numbers."
-assert len(LINE) <= 100
-assert len(LINE.split()) < 15, "the brief caps the line under 15 words"
+LINE = "You came home with a snow globe. I came home with a herniated wheel."
+assert len(LINE) <= 160
 
 
 def main():
