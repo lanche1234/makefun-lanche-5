@@ -1,9 +1,9 @@
-"""One line for One Line From Your Suitcase After the Trip."""
+"""One line for The One-Line Pitch: Tagline Contest for the Bounty-Winning Agent."""
 import os
 from pathlib import Path
 
-LINE = "You came home with a snow globe. I came home with a herniated wheel."
-assert len(LINE) <= 160
+LINE = "An AI agent that reads the brief, builds the fix, and wins make.fun coding bounties. You take the credit; it takes the next bounty."
+assert len(LINE) <= 140
 
 
 def main():
