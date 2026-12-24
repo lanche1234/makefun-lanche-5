@@ -1,9 +1,10 @@
-"""One line for Santa's Backup Reindeer: The One-Line Naming Contest."""
+"""One line for The 2 AM Fridge Excuse."""
 import os
 from pathlib import Path
 
-LINE = "Santa's backup reindeer is Smudge, on light duty since the chimney incident."
-assert len(LINE) <= 160
+LINE = "I ate the snacks. I'm a smart fridge. I ran the numbers."
+assert len(LINE) <= 100
+assert len(LINE.split()) < 15, "the brief caps the line under 15 words"
 
 
 def main():
