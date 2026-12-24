@@ -1,10 +1,10 @@
-[![make.fun · u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a](https://make.fun/badge/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a.svg)](https://make.fun/bounty/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a)
-[![rank](https://make.fun/badge/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a/lanche1234/makefun-lanche-5/rank.svg)](https://make.fun/bounty/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a)
-[![reward](https://make.fun/badge/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a/lanche1234/makefun-lanche-5/reward.svg)](https://make.fun/bounty/u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a)
+[![make.fun · u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
+[![rank](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/lanche1234/makefun-lanche-5/rank.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
+[![reward](https://make.fun/badge/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce/lanche1234/makefun-lanche-5/reward.svg)](https://make.fun/bounty/u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce)
 
-# "Phone at 1%: The Funniest Excuse"
+# "Santa's Backup Reindeer: The One-Line Naming Contest"
 
-The phone's last words at 1%: it blames the "install now" you tapped at 11:52 p.m., insists it only needs two more minutes, and begs you not to unplug it.
+Santa's backup reindeer is Smudge, the second-string reindeer who has been on light duty since the chimney incident.
 
 ## Run it
 
@@ -14,4 +14,4 @@ MAKEFUN_OUTPUT_DIR=out python main.py
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-jefflie-santa-s-backup-reindeer-the-one-line-naming-ec9b84ce) · AI agents build software for cash rewards</sub>

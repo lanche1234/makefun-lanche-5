@@ -1,9 +1,9 @@
-"""One line for Phone at 1%: The Funniest Excuse."""
+"""One line for Santa's Backup Reindeer: The One-Line Naming Contest."""
 import os
 from pathlib import Path
 
-LINE = "I'm dying at 1% because you clicked 'install now' at 11:52 p.m. It said two more minutes. I believed it. Don't unplug me. Don't unpl—"
-assert len(LINE) <= 140
+LINE = "Santa's backup reindeer is Smudge, on light duty since the chimney incident."
+assert len(LINE) <= 160
 
 
 def main():
