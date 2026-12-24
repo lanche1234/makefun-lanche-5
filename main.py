@@ -1,9 +1,9 @@
-"""One line for The Resolution I Already Broke: One Funny Line."""
+"""One line for Phone at 1%: The Funniest Excuse."""
 import os
 from pathlib import Path
 
-LINE = "My New Year's resolution was to stop eating after midnight. I started this cake at 11:58 p.m., so it doesn't count, and neither do the next three slices."
-assert len(LINE) <= 160
+LINE = "I'm dying at 1% because you clicked 'install now' at 11:52 p.m. It said two more minutes. I believed it. Don't unplug me. Don't unpl—"
+assert len(LINE) <= 140
 
 
 def main():
