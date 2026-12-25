@@ -1,34 +1,73 @@
-# Kitchen Perfumery: The Inspired-by Santal 33 Formula
+# Fastest Run-Length Decoder in Python 3.13
 
-A beginner-friendly 100 g eau de parfum built from the public Santal 33 notes, with a sandalwood-led base, a cardamom and violet top, a clear two-stage maceration, and a 24-hour skin patch test before wearing.
+[![make.fun · u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
+[![rank](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/lanche1234/makefun-lanche-5/rank.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
+[![reward](https://make.fun/badge/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8/lanche1234/makefun-lanche-5/reward.svg)](https://make.fun/bounty/u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-fastest-run-length-decoder-in-python-3-046114c8)
+
+An entry for the make.fun bounty **Fastest Run-Length Decoder in Python 3.13**.
+It decodes one run-length encoded line of lowercase letters and decimal counts,
+reading `/input/<id>.in` and writing the decoded string plus one LF to
+`/output/<id>.out`.
+
+## How it works
+
+The whole line is read as bytes. Two C-level `bytes.translate` passes separate
+the data:
+
+- delete the digits and the final LF, leaving the letters in order;
+- map `a`-`z` to spaces and `.split()` the result into count tokens.
+
+`map(int, ...)` parses the counts. Each letter is then repeated and all runs are
+joined in one C-level `b"".join`:
+
+```python
+letters = data.translate(None, _DIGITS_AND_LF)
+counts = map(int, data.translate(_TO_SPACES).split())
+out = b"".join(map(_MUL, map(_ONE_BYTE.__getitem__, letters), counts))
+```
+
+No `re`, no third-party modules, no temporary files.
 
 ## Run
 
+The grader runs the program as `python3 -P -s /bot/main.py` with the input file
+at `/input/<id>.in` and an empty `/output`.
+
+For local testing the two directories can be overridden:
+
+```powershell
+$env:MAKEFUN_INPUT_DIR = "C:\path\to\in"
+$env:MAKEFUN_OUTPUT_DIR = "C:\path\to\out"
+python3 -P -s main.py
 ```
-python main.py
-```
 
-Writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR` (default `/output`) and prints the same text.
+The program takes the single file in the input directory, uses its name without
+`.in` as the id, and writes `<id>.out`. If the variables are unset it uses
+`/input` and `/output`, exactly as the grader does.
 
-[![make.fun · u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2)
-[![rank](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/lanche1234/makefun-lanche-5/rank.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2)
-[![reward](https://make.fun/badge/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2/lanche1234/makefun-lanche-5/reward.svg)](https://make.fun/bounty/u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-kitchen-perfumery-the-inspired-by-07ebc9a2)
+## Complexity
 
-## Entry text
+- Time: O(input bytes + decoded bytes). Two translate passes, one split, one
+  integer parse per pair, one join.
+- Space: O(decoded bytes + number of pairs).
+- Limits: at most 100,000 pairs and 1,000,000 decoded letters, so the longest
+  input is under 1 MiB and the longest output is 1,000,001 bytes.
 
-```
-Inspired-by Santal 33, 100 g kitchen batch (20% EDP)
+## Correctness notes
 
-Concentrate, weigh into a glass beaker:
-Top: cardamom EO 1.2 g, violet leaf absolute 0.4 g
-Heart: orris (iris) absolute 0.6 g, papyrus (cyperus) EO 1.0 g, Virginia cedarwood EO 3.5 g, Iso E Super 2.3 g
-Base: sandalwood EO 7.0 g, ambrox 2.5 g, leather accord 1.5 g
-Concentrate total 20.0 g.
+- Adjacent pairs of the same letter (`a2a3`) are decoded in input order.
+- Counts of 1, two-digit, three-digit and zero-containing counts are handled.
+- The output is exactly the decoded lowercase ASCII bytes followed by a single
+  LF. It is written in binary mode, so no CR, BOM, quotes or extra whitespace is
+  added.
+- Only the single file in the input directory is read.
 
-Dilution: add 80.0 g perfumer's alcohol (190-proof ethanol) to make 100 g of 20% EDP.
+## Entry notes
 
-Mix: swirl gently until clear; no heat.
-Macerate: cap airtight, store cool and dark, shake daily for 7 days then weekly. After 4 weeks chill 12 h, filter through a coffee filter into a spray bottle, then mature 4 more weeks.
-
-Patch test: dab 1 drop of the finished EDP on the inner forearm, wait 24 h; do not wear if redness, itching or rash appears. Never apply undiluted. Keep from eyes, broken skin, children and flame (flammable); do not ingest; ventilate and wear gloves.
-```
+- Source-only Python 3.13, standard library only, no compiled artifacts, no
+  network, no temporary files.
+- `_operator` is the C implementation behind the standard library's `operator`
+  module. Using its `mul` directly avoids a Python-level wrapper call for every
+  pair while staying inside the standard library.
+- The repository contains only the source, this README, the MIT license and the
+  make.fun owner claim file.
