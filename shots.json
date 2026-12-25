@@ -1,6 +1,0 @@
-[
-  { "name": "1-cover.jpg", "query": "?shot=village&seed=1" },
-  { "name": "2-atlas.jpg", "query": "?shot=atlas&seed=1" },
-  { "name": "3-bridge.jpg", "query": "?shot=bridge&seed=1" },
-  { "name": "4-lighthouse.jpg", "query": "?shot=lighthouse&seed=1" }
-]
