@@ -1,26 +1,27 @@
-"""Late Again: The One-Line Excuse Contest.
+"""Write the one-line entry to /output/entry.txt.
 
-Writes the single-line entry text to entry.txt under MAKEFUN_OUTPUT_DIR
-(default: /output) and prints the same line.
+A cat has claimed a pair of warm shoes and wins the argument by not blinking.
 """
 
 import os
 from pathlib import Path
 
-MAX_CHARS = 160
 TEXT = (
-    "I'm late because the new coffee machine at the gas station made me verify my email "
-    "before it would pour a cup, and I'm still waiting on the link."
+    "I'm late because my cat sat on my warm shoes and refused to move. "
+    "I explained the 9 a.m. meeting to her; she stared without blinking "
+    "until I sat back down."
 )
 
-assert len(TEXT) <= MAX_CHARS - 1, "entry must fit the 160-character gate with headroom"
+# Gate: entry.txt must be 1-159 characters; keep one character of headroom.
+assert len(TEXT) <= 158, len(TEXT)
 
 
 def main() -> None:
     out_dir = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
     out_dir.mkdir(parents=True, exist_ok=True)
-    with open(out_dir / "entry.txt", "w", encoding="utf-8", newline="\n") as entry:
-        entry.write(TEXT + "\n")
+    path = out_dir / "entry.txt"
+    with path.open("w", encoding="utf-8", newline="\n") as handle:
+        handle.write(TEXT + "\n")
     print(TEXT)
 
 

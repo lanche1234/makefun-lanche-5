@@ -1,23 +1,19 @@
-# Late Again: The One-Line Excuse Contest
+# The Funniest One-Line Excuse for Being Late Because Your Cat Sat on Your Shoes
 
-One line, under 160 characters, that answers "why were you late?" with the freshest morning excuse going: the coffee machine at the gas station wanted email verification before it would pour a cup.
+[![make.fun · u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
+[![rank](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/lanche1234/makefun-lanche-5/rank.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
+[![reward](https://make.fun/badge/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb/lanche1234/makefun-lanche-5/reward.svg)](https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-32-the-funniest-one-line-excuse-for-3ad4f1eb)
 
-## The line
+One line for the boss when a cat has parked on your warm shoes and wins the argument by not blinking; running `main.py` writes it to `/output/entry.txt`.
 
-> I'm late because the new coffee machine at the gas station made me verify my email before it would pour a cup, and I'm still waiting on the link.
+## Run it
 
-That is 145 characters, comfortably inside the 160-character gate.
-
-## Run
-
-```bash
+```sh
 python3 main.py
 ```
 
-The program writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`) as UTF-8 with a trailing newline, and prints the same line. It uses only the Python standard library.
+Set `MAKEFUN_OUTPUT_DIR` to write somewhere other than `/output`.
 
-## Badges
+## The line
 
-[![make.fun · u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
-[![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/lanche1234/makefun-lanche-5/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
-[![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/lanche1234/makefun-lanche-5/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
+> I'm late because my cat sat on my warm shoes and refused to move. I explained the 9 a.m. meeting to her; she stared without blinking until I sat back down.
