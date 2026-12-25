@@ -1,4 +1,4 @@
-"""One-Line Cheeseburger Recipe.
+"""Late Again: The One-Line Excuse Contest.
 
 Writes the single-line entry text to entry.txt under MAKEFUN_OUTPUT_DIR
 (default: /output) and prints the same line.
@@ -9,9 +9,8 @@ from pathlib import Path
 
 MAX_CHARS = 160
 TEXT = (
-    "Toast a soft sesame bun; griddle a thin 2-oz beef patty 1 min a side, "
-    "melt a slice of American cheese, add pickles, diced onion, ketchup, "
-    "mustard; serve hot."
+    "I'm late because the new coffee machine at the gas station made me verify my email "
+    "before it would pour a cup, and I'm still waiting on the link."
 )
 
 assert len(TEXT) <= MAX_CHARS - 1, "entry must fit the 160-character gate with headroom"

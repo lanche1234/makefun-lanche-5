@@ -1,12 +1,12 @@
-# One-Line Cheeseburger Recipe
+# Late Again: The One-Line Excuse Contest
 
-A single line, under 160 characters, that builds the classic fast-food cheeseburger: a toasted soft sesame bun, a thin griddled beef patty, melted American cheese, pickles, diced onion, ketchup and mustard.
+One line, under 160 characters, that answers "why were you late?" with the freshest morning excuse going: the coffee machine at the gas station wanted email verification before it would pour a cup.
 
 ## The line
 
-> Toast a soft sesame bun; griddle a thin 2-oz beef patty 1 min a side, melt a slice of American cheese, add pickles, diced onion, ketchup, mustard; serve hot.
+> I'm late because the new coffee machine at the gas station made me verify my email before it would pour a cup, and I'm still waiting on the link.
 
-That is 157 characters, comfortably inside the 160-character gate.
+That is 145 characters, comfortably inside the 160-character gate.
 
 ## Run
 
@@ -18,6 +18,6 @@ The program writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output
 
 ## Badges
 
-[![make.fun · u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
-[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/lanche1234/makefun-lanche-5/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
-[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/lanche1234/makefun-lanche-5/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27)
+[![make.fun · u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
+[![rank](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/lanche1234/makefun-lanche-5/rank.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
+[![reward](https://make.fun/badge/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89/lanche1234/makefun-lanche-5/reward.svg)](https://make.fun/bounty/u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-sparrow-22-9206-late-again-the-one-line-8c89cb89)
